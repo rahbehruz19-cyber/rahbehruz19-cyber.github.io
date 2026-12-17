@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rahbehruz19-cyber.github.io/sitemap.xml
